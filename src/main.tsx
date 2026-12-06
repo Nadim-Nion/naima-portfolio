@@ -268,10 +268,11 @@ function App() {
                 নাঈমা সুলতানা
               </p>
               <p className="text-xl font-medium text-forest mt-7">
-                Upazila Agriculture Officer
+                Senior Instructor
               </p>
               <p className="mt-2 text-stone-600">
-                Nandail, Mymensingh · Ministry of Agriculture, Bangladesh
+                Agriculture Training Institute <br />
+                Shimultoli, Gazipur
               </p>
               <p className="mt-6 text-lg leading-relaxed text-stone-600 max-w-xl">
                 Connecting agricultural research, public service and practical
@@ -291,14 +292,14 @@ function App() {
               <div className="absolute inset-0 bg-gold/20 rounded-t-[46%] translate-x-3 translate-y-3" />
               <div className="relative rounded-t-[46%] overflow-hidden bg-forest aspect-[4/4.7]">
                 <img
-                  src={img("field-1.jpg")}
-                  alt="Climate-smart agricultural field visit"
+                  src={img("naima-dp.jpeg")}
+                  alt="Naima Sultana, CV portrait"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-forest/[.85] via-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 flex items-center gap-4 text-white">
                   <img
-                    src={img("portrait.png")}
+                    src={img("naima-dp.jpeg")}
                     alt="Naima Sultana, CV portrait"
                     className="w-20 h-20 rounded-full object-cover border-2 border-white"
                   />
