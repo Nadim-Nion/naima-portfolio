@@ -69,13 +69,13 @@ export const photos = [
   {
     file: "field-1.jpg",
     title: "Climate-smart agriculture",
-    desc: "Field-level technology transfer through a climate-smart project.",
+    desc: "Field-level technology transfer through climate-smart project.",
     type: "Technology",
   },
   {
     file: "field-5.jpg",
     title: "Farmers’ field school",
-    desc: "Practical training and farmer capacity building.",
+    desc: "Practical training and farmers’ capacity building.",
     type: "Training",
   },
   {

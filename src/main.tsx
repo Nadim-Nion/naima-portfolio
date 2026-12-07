@@ -321,7 +321,7 @@ function App() {
           <div className="bg-forest text-cream">
             <div className="wrap grid grid-cols-3 divide-x divide-white/20 py-7 text-center">
               {[
-                ["2013", "Public service since"],
+                ["2013", "Civil service since"],
                 ["3", "University degrees"],
                 ["2", "Refereed publications"],
               ].map(([n, l]) => (
@@ -337,7 +337,7 @@ function App() {
             </div>
           </div>
         </section>
-        
+
         {/* Education */}
         <section id="education" className="wrap section">
           <Heading
